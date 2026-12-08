@@ -2,28 +2,28 @@
 
 > Meta's brief, "Where Plans Go to Die," asked how a messaging app could help friend groups move from "we should hang out" to actually following through. My team designed Say When.
 
-type ...................... Meta design brief
-brief ..................... Meta
-course .................... INFO-I 441, Fall 2026
-product ................... Messaging feature
-team ...................... 5 designers
-my role ................... Research, Figma, prototyping, presenting
-human page ................ #say-when
+type: Meta design brief
+brief: Meta
+course: INFO-I 441, Fall 2026
+product: Messaging feature
+team: 5 designers
+my role: Research, Figma, prototyping, presenting
+human page: #say-when
 
-## ── PROBLEM: PLANS DIE FROM UNCERTAINTY ──
+## PROBLEM: PLANS DIE FROM UNCERTAINTY
 
 The brief was clear that this was never a logistics problem. Our research pointed to something social: plans stall when they're under-detailed, and nobody wants to be the one who pushes. We narrowed our audience to close friends in small group chats.
 I personally interviewed 3 people for this project.
 
-## ── CONCEPT: A PLAN GETS ITS OWN SPACE ──
+## CONCEPT: A PLAN GETS ITS OWN SPACE
 
 Say When opens a contained planning space from a calendar button in the chat header, next to FaceTime. It holds the whole group. When, where, and how long each get their own row, and each can be proposed, countered, and agreed on without waiting on the others. When the plan has passed, the space closes on its own.
 
-## ── TRY IT: CLICK THROUGH ONE PLAN ──
+## TRY IT: CLICK THROUGH ONE PLAN
 
 Interactive click-through demo. Open the human page to try it.
 
-## ── SCREENS: ONE PLAN, START TO FINISH ──
+## SCREENS: ONE PLAN, START TO FINISH
 
 - Screen 01 A plan starts the usual way: "idk whenever works." The calendar button sits beside FaceTime.
 - Screen 02 Ryder proposes 10 AM. The group sees it as a suggestion, not a decision.
@@ -31,8 +31,7 @@ Interactive click-through demo. Open the human page to try it.
 - Screen 04 Every detail is agreed. The space closes on its own after Saturday.
 Open the interactive Figma prototype ↗
 
-## ── DECISIONS: WHAT WE CHOSE AND WHY ──
-
+## DECISIONS: WHAT WE CHOSE AND WHY
 
 ### Prompts ask about details, not attendance
 Prompts focus on time, place, and how long, not on who's going.
@@ -49,7 +48,7 @@ Why: Planning shouldn't flood the group chat for people who aren't deciding yet.
 An early idea asked friends who hadn't opted in to turn on plan detection in the middle of a conversation. We dropped it.
 Why: Asking for consent in front of your friends is social pressure, not real consent. It read as a dark pattern and a privacy step backward.
 
-## ── OUTCOME: WHAT REVIEWERS SAID ──
+## OUTCOME: WHAT REVIEWERS SAID
 
 "The tightest logic chain, the strongest screens, and the most honest deck in the class."
 Meta reviewer, Project 1 feedback

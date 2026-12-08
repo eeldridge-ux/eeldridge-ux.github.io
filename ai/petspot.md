@@ -13,7 +13,7 @@ human page ................ #petspot
 
 ## ── PROBLEM: CLEANING UP AFTER A PET IS HARDER THAN IT LOOKS ──
 
-Our class topic was animals. We landed on something almost every pet owner deals with: accidents that ruin carpets, couches and floors, and leave owners frustrated.
+Our class topic was animals. We landed on something almost every pet owner deals with: pet messes that end up on many different surfaces at home, leaving owners frustrated.
 People have a hard time fully cleaning pet messes at home. We wanted to design something that shows owners the right way to clean each mess, so it stops being such a source of frustration.
 - 63% of owners have given up on cleaning stains and just buy replacements (PR Newswire, 2014)
 - 44% worry about having guests over because of the smell or mess their dog makes (Express, 2021)
@@ -88,6 +88,6 @@ A Settings bug blocked scheduling, the module switches were hard to find, the pe
 ## ── MY PART: WHAT I DID ──
 
 I worked on PetSpot with Ronja Oldenburg, Jillian Hinton and Andrew Sampson, and I was part of every stage: research, designing the app in Figma, designing and prototyping the robot, and user testing.
-Next steps we identified: step-by-step assembly instructions, removable biodegradable linings so the robot stays clean, a quieter robot for dogs who scare easily, and ways to make sure owners still walk their dogs.
+Next steps we identified: step-by-step assembly instructions, removable biodegradable linings so the robot stays clean, a quieter robot for dogs who scare easily, and keeping owners from relying on the robot too much.
 
 /* EOF */

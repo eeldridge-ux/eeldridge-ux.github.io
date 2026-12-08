@@ -3,6 +3,7 @@
 > Informatics student with an HCI minor at Indiana University (May 2027). UX and product design portfolio.
 
 ## Pages
+
 - [Home](ai/home.md): about, experience, projects, contact
 - [Say When](ai/say-when.md): Helping friend groups turn “we should hang out” into a plan that happens, inside the group chat.
 - [Hype Voyage](ai/hype-voyage.md): Reimagining Twitch’s mobile Hype Train as a voyage a streamer’s chat moves forward together.
@@ -12,4 +13,5 @@
 - [PetSpot](ai/petspot.md): A cleaning robot and app built for pet messes, from dog park research to a 3D-printed prototype.
 
 ## Contact
+
 - eeldridge2005@gmail.com

@@ -8,7 +8,7 @@ course: INFO-I 441, Fall 2026
 product: PS5 home screen feature
 research: 15 player interviews
 team: 4 designers
-status: Finished, feedback pending
+status: Finished, won best project
 human page: #playstation
 
 ## BRIEF: WHAT PLAYSTATION ASKED FOR
@@ -80,8 +80,8 @@ For PlayStation, a memory that rekindles a connection leads to more time creatin
 Our team of four worked across research and concepts together. I did a lot of our Figma work and some of the presentation work.
 My own early concept was Link, a profile feature that compared two players' shared and individual games with a match percentage. It scored 15 of 20 in our concept review, and the team moved forward with Remember When.
 
-## OUTCOME: FEEDBACK PENDING
+## OUTCOME: BEST PROJECT
 
-We presented Remember When in December 2026 and are waiting on feedback from PlayStation. I'll add it here when it comes in.
+We presented Remember When in December 2026, and it won best project.
 
 /* EOF */

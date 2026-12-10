@@ -28,13 +28,13 @@ Dean's List: Indiana University (Multiple semesters)
 
 ## TOOLKIT
 
-Figma, Wireframing, Interactive prototyping, User interviews, Usability testing, Python, Swift, React
+Figma, Wireframing, Interactive prototyping, User interviews, Usability testing, Python, React
 
 ## PROJECTS
 
 - [Say When](ai/say-when.md), Meta design brief, Helping friend groups turn “we should hang out” into a plan that happens, inside the group chat.
 - [Hype Voyage](ai/hype-voyage.md), Twitch design brief, Honorable mention, Reimagining Twitch’s mobile Hype Train as a voyage a streamer’s chat moves forward together.
-- [Remember When](ai/playstation.md), Sony PlayStation design brief, Feedback pending, A PS5 feature that brings back a clip of a moment you played with someone, so reaching out to an old friend comes with something to say.
+- [Remember When](ai/playstation.md), Sony PlayStation design brief, Best project, A PS5 feature that brings back a clip of a moment you played with someone, so reaching out to an old friend comes with something to say.
 - [Moodwave](ai/moodwave.md), Web app, Interactive demo, Pick a color for your mood and get a 50-song playlist that blends it with your taste. Built with Claude.
 - [MajorPath](ai/majorpath.md), INFO-I 300, Outstanding Project Award, An app that helps college students find a major and connect with counselors and alumni who match their goals.
 - [PetSpot](ai/petspot.md), I245 Interaction Design Thinking, Fall 2026, A cleaning robot and app built for pet messes, from dog park research to a 3D-printed prototype.

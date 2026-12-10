@@ -14,7 +14,7 @@ human page: #petspot
 ## PROBLEM: CLEANING UP AFTER A PET IS HARDER THAN IT LOOKS
 
 Our class topic was animals. We landed on something almost every pet owner deals with: pet messes that end up on many different surfaces at home, leaving owners frustrated.
-People have a hard time fully cleaning pet messes at home. We wanted to design something that shows owners the right way to clean each mess, so it stops being such a source of frustration.
+People have a hard time fully cleaning pet messes at home. We wanted to design something that helps owners clean up after their pets, whether they're home or away, and makes every kind of mess easier to deal with.
 - 63% of owners have given up on cleaning stains and just buy replacements (PR Newswire, 2014)
 - 44% worry about having guests over because of the smell or mess their dog makes (Express, 2021)
 - 28% of shelter surrenders in one study were for behavior problems, with soiling third among them (Kisley et al., 2024)

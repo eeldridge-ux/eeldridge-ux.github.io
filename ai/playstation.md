@@ -82,6 +82,15 @@ My own early concept was Link, a profile feature that compared two players' shar
 
 ## OUTCOME: BEST PROJECT
 
-We presented Remember When in December 2026, and it won best project.
+We presented Remember When in December 2026. Sony PlayStation's design reviewers critiqued all five teams' concepts and picked ours as the winner.
+
+Reviewer quote: "Create an opportunity for people to connect without trying to force an outcome."
+
+Why it won: the research challenged our first assumptions instead of just backing them up; the appendix showed the directions we explored and why we dropped them; the "it can't fix everything" slide and the walkthrough where Maya never replies showed respect for how complicated gaming friendships are.
+
+What I'd change:
+- Explain when a memory shows up as a home screen tile versus a notification, and walk through each screen so the logic is clear.
+- Tighten the supporting evidence and simplify the relationship diagram.
+- Test with friends who have actually drifted apart, to learn what makes a memory meaningful and whether it leads back to play.
 
 /* EOF */
